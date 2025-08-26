@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "sYhRPCWNk3Dzv8qpJf/0K43cWF2ibWD0lgxpfeoFzlE=",
+  "Source": "barty-api",
+  "BasePath": "_content/barty-api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
